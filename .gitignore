@@ -91,5 +91,4 @@ settings_local.py
 .env
 
 # Django settings
-**/settings.py
 **/settings_local.py
